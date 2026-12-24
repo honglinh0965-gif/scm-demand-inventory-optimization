@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# File tạm của Excel và Power BI
+~$*.xlsx
+~$*.xlsm
+*.tmp
+
+# Dữ liệu gốc quá nặng (chỉ giữ link tải trong data/README.md)
+data/raw/*.csv
+data/raw/*.zip
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
