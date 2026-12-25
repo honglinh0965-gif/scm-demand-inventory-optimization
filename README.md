@@ -15,7 +15,7 @@ D? án cá nhân xây d?ng lu?ng phân tích **End-to-End** trên b? d? li?u **DataCo S
 
 ## Ti?n ??
 - [x] **Tu?n 1:** Kh?i t?o GitHub, ki?m tra DataCo, hoàn thành Project Charter, Data Guide & Assumptions.
-- [ ] **Tu?n 2:** Làm s?ch d? li?u & phân lo?i ABC–XYZ b?ng Excel.
+- [x] **Tu?n 2:** Làm s?ch d? li?u & phân lo?i ABC–XYZ b?ng Excel.
 - [ ] **Tu?n 3:** D? báo nhu c?u b?ng Python.
 - [ ] **Tu?n 4:** T?i ?u Safety Stock/ROP & Backtesting b?ng Python.
 - [ ] **Tu?n 5:** D?ng Power BI Control Tower & What-if Simulator.
