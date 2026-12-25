@@ -1,22 +1,44 @@
-# End-to-End Supply Chain: Demand Forecasting & Inventory Optimization
+# \# End-to-End Supply Chain: Demand Forecasting \& Inventory Optimization
 
-D? �n c� nh�n x�y d?ng lu?ng ph�n t�ch **End-to-End** tr�n b? d? li?u **DataCo Smart Supply Chain** (118 SKU, 65.752 ??n h�ng, 37 th�ng), k?t n?i **Excel ? Python ? Power BI**.
+# 
 
-## T�i li?u d? �n
-- B�i to�n & KPI Tree: [docs/project_charter.md](docs/project_charter.md)
-- Nh?t k� gi? ??nh chi ph�: [docs/assumptions.md](docs/assumptions.md)
-- H??ng d?n d? li?u: [data/README.md](data/README.md)
+# Dự án cá nhân xây dựng luồng phân tích \*\*End-to-End\*\* trên bộ dữ liệu \*\*DataCo Smart Supply Chain\*\* (118 SKU, 65.752 đơn hàng, 37 tháng), kết nối \*\*Excel → Python → Power BI\*\*.
 
-## K?t qu? ch�nh (Before vs. After)
-- *TBD � C?p nh?t sau khi ho�n th�nh Backtesting ? Tu?n 4.*
+# 
 
-## Xem tr??c Dashboard (Power BI)
-- *TBD � Ch�n ?nh/GIF Control Tower ? Tu?n 5�6.*
+# \## Tài liệu dự án
 
-## Ti?n ??
-- [x] **Tu?n 1:** Kh?i t?o GitHub, ki?m tra DataCo, ho�n th�nh Project Charter, Data Guide & Assumptions.
-- [x] **Tu?n 2:** L�m s?ch d? li?u & ph�n lo?i ABC�XYZ b?ng Excel.
-- [ ] **Tu?n 3:** D? b�o nhu c?u b?ng Python.
-- [ ] **Tu?n 4:** T?i ?u Safety Stock/ROP & Backtesting b?ng Python.
-- [ ] **Tu?n 5:** D?ng Power BI Control Tower & What-if Simulator.
-- [ ] **Tu?n 6:** ??i chi?u s? li?u & ?�ng g�i ho�n ch?nh.
+# \- Bài toán \& KPI Tree: \[docs/project\_charter.md](docs/project\_charter.md)
+
+# \- Nhật ký giả định chi phí: \[docs/assumptions.md](docs/assumptions.md)
+
+# \- Hướng dẫn dữ liệu: \[data/README.md](data/README.md)
+
+# 
+
+# \## Kết quả chính (Before vs. After)
+
+# \- \*TBD — Cập nhật sau khi hoàn thành Backtesting ở Tuần 4.\*
+
+# 
+
+# \## Xem trước Dashboard (Power BI)
+
+# \- \*TBD — Chèn ảnh/GIF Control Tower ở Tuần 5–6.\*
+
+# 
+
+# \## Tiến độ
+
+# \- \[x] \*\*Tuần 1:\*\* Khởi tạo GitHub, kiểm tra DataCo, hoàn thành Project Charter, Data Guide \& Assumptions.
+
+# \- \[x] \*\*Tuần 2:\*\* Làm sạch dữ liệu bằng Power Query, EDA \& phân loại ABC–XYZ bằng Excel (9 SKU nhóm X đóng góp 88% doanh thu, 0 mã AZ).
+
+# \- \[ ] \*\*Tuần 3:\*\* Dự báo nhu cầu bằng Python.
+
+# \- \[ ] \*\*Tuần 4:\*\* Tối ưu Safety Stock/ROP \& Backtesting bằng Python.
+
+# \- \[ ] \*\*Tuần 5:\*\* Dựng Power BI Control Tower \& What-if Simulator.
+
+# \- \[ ] \*\*Tuần 6:\*\* Đối chiếu số liệu \& đóng gói hoàn chỉnh.
+
