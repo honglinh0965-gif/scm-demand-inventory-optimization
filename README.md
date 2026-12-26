@@ -34,7 +34,7 @@
 
 # \- \[x] Tuần 2: Làm sạch dữ liệu bằng Power Query, EDA \& phân loại ABC–XYZ bằng Excel (9 SKU nhóm X đóng góp 88% doanh thu, 0 mã AZ).
 
-# \- \[ ] Tuần 3: Dự báo nhu cầu bằng Python.
+# \- \[x] Tuần 3: Dự báo nhu cầu bằng Python.
 
 # \- \[ ] Tuần 4: Tối ưu Safety Stock/ROP \& Backtesting bằng Python.
 
