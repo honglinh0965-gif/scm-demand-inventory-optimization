@@ -47,9 +47,9 @@ Mình so sánh chính sách cũ Baseline (giữ tồn kho an toàn cố định 
 - Mục tiêu mức phục vụ (Target CSL): phân tầng theo ma trận ABC-XYZ (AX: 98%, giảm dần đến CZ: 85%)
 
 ## 5. Tiến độ thực hiện
-- [x] Tuần 1: Khởi tạo GitHub, kiểm tra dữ liệu DataCo, hoàn thành Project Charter, Data Guide và Assumptions.
-- [x] Tuần 2: Làm sạch dữ liệu bằng Power Query, phân tích EDA và phân loại ABC-XYZ bằng Excel.
-- [x] Tuần 3: Dự báo nhu cầu (MA3, Seasonal Naive, ETS/SES) bằng Python và đánh giá WAPE, Bias, RMSE.
-- [x] Tuần 4: Tối ưu Dynamic Safety Stock, ROP, EOQ và chạy Backtesting 6 tháng bằng Python.
-- [x] Tuần 5: Dựng Power BI Control Tower với mô hình Star Schema, DAX và What-if Simulator.
-- [x] Tuần 6: Đối chiếu số liệu, chèn ảnh dashboard và hoàn thiện hồ sơ dự án.
+- [x] Khởi tạo GitHub, kiểm tra dữ liệu DataCo, hoàn thành Project Charter, Data Guide và Assumptions.
+- [x] Làm sạch dữ liệu bằng Power Query, phân tích EDA và phân loại ABC-XYZ bằng Excel.
+- [x] Dự báo nhu cầu (MA3, Seasonal Naive, ETS/SES) bằng Python và đánh giá WAPE, Bias, RMSE.
+- [x] Tối ưu Dynamic Safety Stock, ROP, EOQ và chạy Backtesting 6 tháng bằng Python.
+- [x] Dựng Power BI Control Tower với mô hình Star Schema, DAX và What-if Simulator.
+- [x] Đối chiếu số liệu, chèn ảnh dashboard và hoàn thiện hồ sơ dự án.
