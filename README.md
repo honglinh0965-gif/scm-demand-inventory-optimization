@@ -29,16 +29,16 @@ Mình so sánh chính sách cũ Baseline (giữ tồn kho an toàn cố định 
 ## 3. Xem trước Dashboard (Power BI Control Tower)
 
 ### Executive Overview
-![Executive Overview](powerbi/screenshots/01_overview.png)
+![Executive Overview](powerbi/screenshots/Executive%20Overview.png)
 
 ### Forecast Performance
-![Forecast Performance](powerbi/screenshots/02_forecast.png)
+![Forecast Performance](powerbi/screenshots/Forecast%20Performance.png)
 
 ### Inventory Action List
-![Inventory Action List](powerbi/screenshots/03_action_list.png)
+![Inventory Action List](powerbi/screenshots/Inventory%20Action%20List.png)
 
 ### What-if Simulator
-![What-if Simulator](powerbi/screenshots/04_whatif.png)
+![What-if Simulator](powerbi/screenshots/What-if%20Simulator.png)
 
 ## 4. Giả định chính
 - Giá vốn hàng bán (COGS): 70% doanh thu
